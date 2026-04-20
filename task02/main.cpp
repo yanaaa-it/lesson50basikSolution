@@ -23,6 +23,5 @@ int main() {
 	}
 	else { print("Error"); }
 
-
 	return 0;
 }
