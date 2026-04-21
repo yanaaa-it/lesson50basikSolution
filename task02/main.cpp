@@ -10,8 +10,8 @@ int main() {
 	cin >> N;
 
 	if (number == 1) {
-		int factorial = find_factorial(N);
-		print("factorial --->" + to_string(factorial));
+		int fibonacci = recursion(N);
+		print("fibonacci --->" + to_string(factorial));
 	}
 	else if (number == 2) {
 		string to_N = to_N_element(N);
